@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio Layout Replica</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      height: 100vh;
+      width: 100vw;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+      font-family: Arial, sans-serif;
+    }
+
+    .hero-container {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      /* background removed */
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .overlay-text {
+      position: absolute;
+      text-align: center;
+      color: white;
+      text-transform: uppercase;
+    
+      left: 50%;
+      transform: translateX(-50%);
+    }
+
+    .title-small {
+      font-size: 22px;
+      letter-spacing: 0.6em;
+      margin-bottom: 10px;
+      font-weight: 300;
+    }
+
+    .title-large {
+      font-size: 110px;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      margin: 0;
+    }
+
+    .subtitle {
+      font-size: 30px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      margin-top: 10px;
+    }
+
+    .year {
+      font-size: 24px;
+      font-weight: 500;
+      margin-top: 5px;
+      letter-spacing: 0.3em;
+    }
+  .bg-img {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="hero-container">
+    <img src="0128 - Copy.png" class="bg-img" />
+    <div class="overlay-text">
+      <div class="title-small">illustration</div>
+      <div class="title-large">PORTFOLIO</div>
+      <div class="subtitle">ARYAN</div>
+      <div class="year">2024-2026
+
+      </div>
+    </div>
+  </div>
+</body>
+</html>

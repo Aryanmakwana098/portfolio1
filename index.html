@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Me</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: #f5f5f5;
+      font-family: "Inter", sans-serif;
+      color: #222;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 40px 20px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+    }
+
+    .left img {
+      width: 100%;
+      border-radius: 20px;
+      object-fit: cover;
+    }
+
+    h1 {
+      font-size: 3rem;
+      margin: 0 0 10px;
+      font-weight: 800;
+    }
+
+    h2 {
+      font-size: 1.4rem;
+      margin-top: 40px;
+      margin-bottom: 10px;
+      font-weight: 700;
+    }
+
+    .text {
+      font-size: 1rem;
+      line-height: 1.6;
+      max-width: 90%;
+    }
+
+    .skills, .experience {
+      margin-top: 10px;
+    }
+
+    .skills-list, .exp-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .footer {
+      margin-top: 60px;
+      text-align: center;
+      font-size: 0.9rem;
+      color: #555;
+      padding-bottom: 20px;
+    }
+
+    /* Responsive */
+    @media (max-width: 800px) {
+      .container {
+        grid-template-columns: 1fr;
+      }
+      h1 {
+        font-size: 2.4rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <!-- LEFT SIDE IMAGE -->
+    <div class="left">
+      <img src="download (50).jpeg" alt="Profile Image" />
+    </div>
+
+    <!-- RIGHT SIDE CONTENT -->
+    <div class="right">
+      <div style="display:flex;align-items:center;gap:15px;">
+        <h1 style="margin:0;">Hello!</h1>
+        <img src="Logo.jpg" alt="Icon" style="width:60px;height:60px;object-fit:cover;border-radius:12px;" />
+      </div>
+      <div class="text">
+        <br><br>
+        "My name is Aryan Makwana. I am a multidisciplinary designer with strengths in 3D art, animation,
+	 visual storytelling, and concept development. I enjoy exploring how ideas translate into form, 
+	movement, and atmosphere—whether through environments, characters, or interactive experiences.
+
+	I am deeply interested in game design and cinematic world-building, where narrative, design, and technology intersect. 
+	I enjoy building things from scratch, experimenting with tools, and learning through hands-on problem-	solving. For me, \
+	design is not just about aesthetics, but about communicating emotion, intent, and experience."
+        <br><br>
+      </div>
+
+      <h2>EDUCATION</h2>
+      <div class="text">
+       In terms of my education, I have completed my SSC with a 97 percentile, 
+	reflecting my strong academic foundation and consistency. I am currently 
+	pursuing my HSC through NIOS, which has given me the flexibility to focus 
+	deeply on developing my creative skills alongside academics. This path has
+	allowed me to balance structured learning with independent exploration in 
+	design, animation, and storytelling.
+      </div>
+
+      <h2>SKILLS</h2>
+      <div class="skills-list text">
+        • Hard surface modeling<br>
+        • story telling<br>
+        • Simulation physics
+      </div>
+
+      <h2>EXPERIENCE</h2>
+      <div class="exp-list text">
+        <br>
+         worked for Clyro case
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    Email: aryanmakwana839@gmail.com / Instagram: @makwanaa_aryan
+  </div>
+
+</body>
+</html>
